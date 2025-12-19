@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+openai
+langchain
+langchain-openai
+python-dotenv
+jupyter
+matplotlib
+seaborn

@@ -1,0 +1,51 @@
+patient_id,current_meds
+P0000,"Aspirin, Atorvastatin"
+P0001,
+P0002,"Amoxicillin, Aspirin"
+P0003,Aspirin
+P0004,Metformin
+P0005,"Aspirin, Lisinopril, Atorvastatin"
+P0006,Metformin
+P0007,Metformin
+P0008,
+P0009,Amoxicillin
+P0010,
+P0011,Amoxicillin
+P0012,Metformin
+P0013,"Amoxicillin, Lisinopril"
+P0014,"Amoxicillin, Lisinopril, Metformin"
+P0015,
+P0016,
+P0017,
+P0018,"Lisinopril, Atorvastatin"
+P0019,
+P0020,
+P0021,Atorvastatin
+P0022,Atorvastatin
+P0023,Lisinopril
+P0024,
+P0025,"Atorvastatin, Aspirin, Metformin"
+P0026,
+P0027,"Lisinopril, Atorvastatin"
+P0028,Aspirin
+P0029,"Atorvastatin, Aspirin, Metformin"
+P0030,"Atorvastatin, Metformin, Amoxicillin"
+P0031,
+P0032,"Aspirin, Atorvastatin, Lisinopril"
+P0033,"Aspirin, Metformin, Lisinopril"
+P0034,Metformin
+P0035,
+P0036,Atorvastatin
+P0037,"Metformin, Atorvastatin, Aspirin"
+P0038,"Aspirin, Lisinopril"
+P0039,Aspirin
+P0040,"Metformin, Atorvastatin"
+P0041,"Aspirin, Lisinopril, Metformin"
+P0042,
+P0043,"Lisinopril, Aspirin"
+P0044,"Atorvastatin, Amoxicillin"
+P0045,
+P0046,"Amoxicillin, Atorvastatin, Lisinopril"
+P0047,"Lisinopril, Aspirin, Amoxicillin"
+P0048,"Atorvastatin, Amoxicillin"
+P0049,"Metformin, Aspirin"

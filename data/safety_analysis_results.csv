@@ -1,0 +1,51 @@
+patient_id,risk_score,signals
+P0000,10,"['Note Insight: Potential safety concern detected in notes: dizziness, nausea']"
+P0001,10,"['Note Insight: Potential safety concern detected in notes: dizziness, nausea']"
+P0002,10,['Note Insight: Potential safety concern detected in notes: agitated']
+P0003,10,['Note Insight: Potential safety concern detected in notes: pain']
+P0004,0,[]
+P0005,0,[]
+P0006,0,[]
+P0007,0,[]
+P0008,0,[]
+P0009,10,['Note Insight: Potential safety concern detected in notes: pain']
+P0010,10,['Note Insight: Potential safety concern detected in notes: agitated']
+P0011,10,"['Note Insight: Potential safety concern detected in notes: dizziness, nausea']"
+P0012,20,"['Note Insight: Potential safety concern detected in notes: pain', 'Incident Reported: Fall in bathroom.']"
+P0013,20,"['Note Insight: Potential safety concern detected in notes: pain', 'Incident Reported: IV infiltration.']"
+P0014,10,['Elevated Creatinine - Potential Kidney Injury']
+P0015,0,[]
+P0016,10,['Incident Reported: Fall in bathroom.']
+P0017,20,"['Note Insight: Potential safety concern detected in notes: pain', 'Incident Reported: Fall in bathroom.']"
+P0018,0,[]
+P0019,10,['Note Insight: Potential safety concern detected in notes: pain']
+P0020,0,[]
+P0021,20,"['Note Insight: Potential safety concern detected in notes: dizziness, nausea', 'Incident Reported: Fall in bathroom.']"
+P0022,10,['Incident Reported: Fall in bathroom.']
+P0023,10,['Note Insight: Potential safety concern detected in notes: agitated']
+P0024,10,['Incident Reported: Fall in bathroom.']
+P0025,10,"['Note Insight: Potential safety concern detected in notes: dizziness, nausea']"
+P0026,0,[]
+P0027,10,['Note Insight: Potential safety concern detected in notes: agitated']
+P0028,0,[]
+P0029,10,['Incident Reported: IV infiltration.']
+P0030,0,[]
+P0031,0,[]
+P0032,10,['Note Insight: Potential safety concern detected in notes: pain']
+P0033,10,['Note Insight: Potential safety concern detected in notes: agitated']
+P0034,10,['Note Insight: Potential safety concern detected in notes: agitated']
+P0035,10,['Note Insight: Potential safety concern detected in notes: agitated']
+P0036,0,[]
+P0037,10,"['Note Insight: Potential safety concern detected in notes: dizziness, nausea']"
+P0038,20,"['Note Insight: Potential safety concern detected in notes: pain', 'Incident Reported: IV infiltration.']"
+P0039,30,"['Hypotension detected', 'Elevated Creatinine - Potential Kidney Injury', 'Note Insight: Potential safety concern detected in notes: pain']"
+P0040,20,"['Note Insight: Potential safety concern detected in notes: agitated', 'Incident Reported: Fall in bathroom.']"
+P0041,0,[]
+P0042,10,['Note Insight: Potential safety concern detected in notes: agitated']
+P0043,0,[]
+P0044,20,"['Note Insight: Potential safety concern detected in notes: agitated', 'Incident Reported: Medication administration error.']"
+P0045,0,[]
+P0046,30,"['Hypotension detected', 'Note Insight: Potential safety concern detected in notes: agitated', 'Incident Reported: IV infiltration.']"
+P0047,10,['Note Insight: Potential safety concern detected in notes: pain']
+P0048,20,"['Elevated Creatinine - Potential Kidney Injury', 'Note Insight: Potential safety concern detected in notes: pain']"
+P0049,10,['Note Insight: Potential safety concern detected in notes: pain']
